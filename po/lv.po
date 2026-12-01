@@ -83,21 +83,21 @@ msgstr "montēšanas punkts: %s\n"
 #: panel-plugin/devices.c:172
 #, c-format
 msgid "not mounted\n"
-msgstr "nav montēts\n"
+msgstr "nav piemontēts\n"
 
 #: panel-plugin/devices.c:281 panel-plugin/devices.c:301
 #: panel-plugin/devices.c:357 panel-plugin/devices.c:367
 #: panel-plugin/devices.c:376 panel-plugin/devices.c:462
 msgid "Xfce 4 Mount Plugin"
-msgstr "Xfce 4 montēšanas spraudnis"
+msgstr "Xfce 4 piemontēšanas spraudnis"
 
 #: panel-plugin/devices.c:283
 msgid "Failed to mount device:"
-msgstr "Neizdevās montēt ierīci:"
+msgstr "Neizdevās piemontēt ierīci:"
 
 #: panel-plugin/devices.c:303
 msgid "Error executing on-mount command:"
-msgstr "Kļūda, izpildot pēcmontēšanas komandu:"
+msgstr "Kļūda, izpildot pēcpiemontēšanas komandu:"
 
 #: panel-plugin/devices.c:359
 msgid "Failed to umount device:"
@@ -128,13 +128,13 @@ msgstr "[%s/%s] %s brīvs"
 
 #: panel-plugin/mount-plugin.c:275
 msgid "<span foreground=\"#FF0000\">not mounted</span>"
-msgstr "<span foreground=\"#FF0000\">nav montēts</span>"
+msgstr "<span foreground=\"#FF0000\">nav piemontēts</span>"
 
 #: panel-plugin/mount-plugin.c:350
 msgid ""
 "<b><i><span font_size=\"large\">Xfce 4 Mount Plugin – Devices and Mount "
 "Points</span></i></b>"
-msgstr "<b><i><span font_size=\"large\">Xfce 4 montēšanas spraudnis – ierīces un montēšanas punkti</span></i></b>"
+msgstr "<b><i><span font_size=\"large\">Xfce 4 piemontēšanas spraudnis – ierīces un montēšanas punkti</span></i></b>"
 
 #: panel-plugin/mount-plugin.c:561
 msgid "devices"
@@ -142,7 +142,7 @@ msgstr "ierīces"
 
 #: panel-plugin/mount-plugin.c:751
 msgid "Mount Plugin"
-msgstr "Montēšanas spraudnis"
+msgstr "Piemontēšanas spraudnis"
 
 #: panel-plugin/mount-plugin.c:754
 msgid "_Close"
@@ -184,11 +184,11 @@ msgid ""
 "This command will be executed after mounting the device with the mount point of the device as argument.\n"
 "If you are unsure what to insert, try \"%s %%m\".\n"
 "'%%d' can be used to specify the device, '%%m' for the mountpoint."
-msgstr "Šī komanda tiks izpildīta pēc ierīces montēšanas, kā argumentu nododot ierīces montēšanas punktu.\nJa nezināt, ko ievadīt, mēģiniet „%s %%m”.\n„%%d” var izmantot ierīces norādīšanai, „%%m” — montēšanas punkta norādīšanai."
+msgstr "Šī komanda tiks izpildīta pēc ierīces piemontēšanas, kā argumentu nododot ierīces montēšanas punktu.\nJa nezināt, ko ievadīt, mēģiniet „%s %%m”.\n„%%d” var izmantot ierīces norādīšanai, „%%m” — montēšanas punkta norādīšanai."
 
 #: panel-plugin/mount-plugin.c:852
 msgid "_Execute after mounting:"
-msgstr "_Izpildīt pēc montēšanas:"
+msgstr "_Izpildīt pēc piemontēšanas:"
 
 #: panel-plugin/mount-plugin.c:874
 msgid ""
@@ -209,7 +209,7 @@ msgstr "Lielākā daļa lietotāju vēlēsies abu komandu sākumā pievienot „
 
 #: panel-plugin/mount-plugin.c:905
 msgid "_Mount command:"
-msgstr "_Montēšanas komanda:"
+msgstr "Pie_montēšanas komanda:"
 
 #: panel-plugin/mount-plugin.c:910
 msgid "_Unmount command:"
@@ -233,7 +233,7 @@ msgstr "Rādīt _tīkla datņu sistēmas"
 msgid ""
 "Activate this option to also eject a CD-drive after unmounting and to insert"
 " before mounting."
-msgstr "Ieslēdziet šo opciju, lai pēc atmontēšanas CD diskdzinis arī izgrūstu disku un pirms montēšanas to ievilktu."
+msgstr "Ieslēdziet šo opciju, lai pēc atmontēšanas CD diskdzinis arī izgrūstu disku un pirms piemontēšanas to ievilktu."
 
 #: panel-plugin/mount-plugin.c:969
 msgid "_Eject CD-drives"
@@ -280,7 +280,7 @@ msgstr "_Datņu sistēmas"
 
 #: panel-plugin/mount-plugin.c:1086
 msgid "Show partitions/devices and allow to mount/unmount them"
-msgstr "Rādīt nodalījumus/ierīces un ļaut tos montēt/atmontēt"
+msgstr "Rādīt nodalījumus/ierīces un ļaut tos piemontēt/atmontēt"
 
 #: panel-plugin/mount-plugin.c:1089
 msgid "translator-credits"
@@ -288,8 +288,8 @@ msgstr "Rihards Priedītis <rprieditis@gmail.com>"
 
 #: panel-plugin/xfce4-mount-plugin.desktop.in:5
 msgid "Mount devices"
-msgstr "Montēt ierīces"
+msgstr "Piemontēt ierīces"
 
 #: panel-plugin/xfce4-mount-plugin.desktop.in:6
 msgid "Shows all mountable devices and (un)mounts them on request."
-msgstr "Rāda visas montējamās ierīces un pēc pieprasījuma tās montē vai atmontē."
+msgstr "Rāda visas piemontējamās ierīces un pēc pieprasījuma tās piemontē vai atmontē."
