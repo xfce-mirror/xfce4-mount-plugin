@@ -45,17 +45,17 @@ msgstr "өлшемі:                %g\n"
 #: panel-plugin/devices.c:80
 #, c-format
 msgid "used size:           %g\n"
-msgstr "пайдаланылған өлшемі:           %g\n"
+msgstr "пайдаланылған көлем: %g\n"
 
 #: panel-plugin/devices.c:81
 #, c-format
 msgid "available size:       %g\n"
-msgstr "қолжетімді өлшемі:       %g\n"
+msgstr "бос көлем: %g\n"
 
 #: panel-plugin/devices.c:82
 #, c-format
 msgid "percentage used:     %d\n"
-msgstr "пайдаланылған пайызы:     %d\n"
+msgstr "пайдаланылған үлесі: %d\n"
 
 #: panel-plugin/devices.c:83
 #, c-format
@@ -112,7 +112,7 @@ msgstr "Қате орын алды. Құрылғыны шығаруға болм
 msgid ""
 "Your /etc/fstab could not be read. This will severely degrade the plugin's "
 "abilities."
-msgstr "Сіздің /etc/fstab файлыңызды оқу мүмкін емес. Бұл плагин мүмкіндіктерін едәуір нашарлатады."
+msgstr "/etc/fstab файлын оқу мүмкін болмады. Бұл плагиннің мүмкіндіктерін едәуір шектейді."
 
 #: panel-plugin/mount-plugin.c:194
 msgid " -> "
@@ -153,7 +153,7 @@ msgstr "Қасиеттері"
 msgid ""
 "This is only useful and recommended if you specify \"sync\" as part of the "
 "\"unmount\" command string."
-msgstr "Бұл тек \"unmount\" командалық жолының бөлігі ретінде \"sync\" опциясын көрсетсеңіз ғана пайдалы және ұсынылады."
+msgstr "Бұл опция \"unmount\" командасының құрамында \"sync\" көрсетілген жағдайда ғана пайдалы әрі ұсынылады."
 
 #: panel-plugin/mount-plugin.c:792
 msgid "Show _message after unmount"
@@ -195,7 +195,7 @@ msgstr "ЕСКЕРТУ: Бұл опциялар тек мамандарға ар
 
 #: panel-plugin/mount-plugin.c:878
 msgid "_Custom commands"
-msgstr "_Таңдауыңызша командалар"
+msgstr "_Пайдаланушылық командалар"
 
 #: panel-plugin/mount-plugin.c:897
 #, c-format
@@ -210,7 +210,7 @@ msgstr "Тір_кеу командасы:"
 
 #: panel-plugin/mount-plugin.c:910
 msgid "_Unmount command:"
-msgstr "Тіркеуден ш_ығару ко_мандасы:"
+msgstr "Тіркеуден шығару ко_мандасы:"
 
 #: panel-plugin/mount-plugin.c:933
 msgid "_Commands"
@@ -265,7 +265,7 @@ msgid ""
 "It is up to you to specify correct devices or mount points.\n"
 "An asterisk (*) can be used as a placeholder at the end of\n"
 "a path, e.g., \"/mnt/*\" to exclude any mountpoints below \"/mnt\".\n"
-msgstr "Мәзірден келесі файлдық жүйелерді алып тастау.\nТізім бос орындармен ажыратылады.\nДұрыс құрылғыларды немесе тіркеу нүктелерін көрсету өз еркіңізде.\nЖолдың соңында жұлдызша (*) белгісін орын толтырғыш ретінде қолдануға болады,\nмысалы, \"/mnt/*\" астындағы кез келген тіркеу нүктелерін алып тастау үшін \"/mnt/*\" қолданыңыз.\n"
+msgstr "Мәзірден келесі файлдық жүйелерді алып тастау.\nТізім бос орындармен ажыратылады.\nДұрыс құрылғыларды немесе тіркеу нүктелерін көрсету өз еркіңізде.\nЖолдың соңында жұлдызша (*) белгісін орын толтырғыш ретінде қолдануға болады,\nмысалы, «/mnt/*» астындағы кез келген тіркеу нүктелерін алып тастау үшін «/mnt/*» қолданыңыз.\n"
 
 #: panel-plugin/mount-plugin.c:1043
 msgid "E_xclude specified file systems"
@@ -277,7 +277,7 @@ msgstr "_Файлдық жүйелер"
 
 #: panel-plugin/mount-plugin.c:1086
 msgid "Show partitions/devices and allow to mount/unmount them"
-msgstr "Бөлімдерді/құрылғыларды көрсету және оларды тіркеуге/ажыратуға рұқсат беру"
+msgstr "Бөлімдер мен құрылғыларды көрсету, оларды тіркеуге және тіркеуден шығаруға мүмкіндік беру"
 
 #: panel-plugin/mount-plugin.c:1089
 msgid "translator-credits"
@@ -289,4 +289,4 @@ msgstr "Құрылғыларды тіркеу"
 
 #: panel-plugin/xfce4-mount-plugin.desktop.in:6
 msgid "Shows all mountable devices and (un)mounts them on request."
-msgstr "Тіркеуге болатын барлық құрылғыларды көрсетеді және сұраныс бойынша оларды тіркейді немесе ажыратады."
+msgstr "Тіркеуге болатын барлық құрылғыны көрсетеді. Сұрау бойынша оларды тіркейді немесе тіркеуден шығарады."
