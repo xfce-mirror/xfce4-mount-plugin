@@ -1,0 +1,295 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-mount-plugin package.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Warut Bunprasert <warut.b@disroot.org>, 2025
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-11-11 00:59+0100\n"
+"PO-Revision-Date: 2013-07-03 19:06+0000\n"
+"Last-Translator: Warut Bunprasert <warut.b@disroot.org>, 2025\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfce-panel-plugins/language/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: panel-plugin/devices.c:67
+#, c-format
+msgid "%.1f B"
+msgstr "%.1f B"
+
+#: panel-plugin/devices.c:68
+#, c-format
+msgid "%.1f KB"
+msgstr "%.1f kB"
+
+#: panel-plugin/devices.c:69
+#, c-format
+msgid "%.1f MB"
+msgstr "%.1f MB"
+
+#: panel-plugin/devices.c:70
+#, c-format
+msgid "%.1f GB"
+msgstr "%.1f GB"
+
+#: panel-plugin/devices.c:79
+#, c-format
+msgid "size:                %g\n"
+msgstr "grandeco:                %g\n"
+
+#: panel-plugin/devices.c:80
+#, c-format
+msgid "used size:           %g\n"
+msgstr "uzita grandeco:           %g\n"
+
+#: panel-plugin/devices.c:81
+#, c-format
+msgid "available size:       %g\n"
+msgstr "disponebla grandeco:       %g\n"
+
+#: panel-plugin/devices.c:82
+#, c-format
+msgid "percentage used:     %d\n"
+msgstr "uzita procento:     %d\n"
+
+#: panel-plugin/devices.c:83
+#, c-format
+msgid "file system type:    %s\n"
+msgstr "tipo de dosiersistemo:    %s\n"
+
+#: panel-plugin/devices.c:84
+#, c-format
+msgid "actual mount point:  %s\n"
+msgstr "efektiva surmetingo:  %s\n"
+
+#: panel-plugin/devices.c:167
+#, c-format
+msgid "disk: %s\n"
+msgstr "disko: %s\n"
+
+#: panel-plugin/devices.c:168
+#, c-format
+msgid "mount point: %s\n"
+msgstr "surmetingo: %s\n"
+
+#: panel-plugin/devices.c:172
+#, c-format
+msgid "not mounted\n"
+msgstr "ne muntita\n"
+
+#: panel-plugin/devices.c:281 panel-plugin/devices.c:301
+#: panel-plugin/devices.c:357 panel-plugin/devices.c:367
+#: panel-plugin/devices.c:376 panel-plugin/devices.c:462
+msgid "Xfce 4 Mount Plugin"
+msgstr "Munta kromprogramo de Xfce 4"
+
+#: panel-plugin/devices.c:283
+msgid "Failed to mount device:"
+msgstr "Malsukcesis munti aparaton:"
+
+#: panel-plugin/devices.c:303
+msgid "Error executing on-mount command:"
+msgstr "Eraro dum plenumo de la ĉemunta komando:"
+
+#: panel-plugin/devices.c:359
+msgid "Failed to umount device:"
+msgstr "Malsukcesis demunti aparaton:"
+
+#: panel-plugin/devices.c:369
+msgid "The device should be removable safely now:"
+msgstr "La aparato nun devus esti sekure demetebla:"
+
+#: panel-plugin/devices.c:378
+msgid "An error occurred. The device should not be removed:"
+msgstr "Eraro okazis. La aparato ne estu demetita:"
+
+#: panel-plugin/devices.c:464
+msgid ""
+"Your /etc/fstab could not be read. This will severely degrade the plugin's "
+"abilities."
+msgstr "Ne eblis legi vian /etc/fstab. Tio grave malpliigos la kapablojn de la kromprogramo."
+
+#: panel-plugin/mount-plugin.c:194
+msgid " -> "
+msgstr " -> "
+
+#: panel-plugin/mount-plugin.c:252
+#, c-format
+msgid "[%s/%s] %s free"
+msgstr "[%s/%s] %s libera"
+
+#: panel-plugin/mount-plugin.c:275
+msgid "<span foreground=\"#FF0000\">not mounted</span>"
+msgstr "<span foreground=\"#FF0000\">ne muntita</span>"
+
+#: panel-plugin/mount-plugin.c:350
+msgid ""
+"<b><i><span font_size=\"large\">Xfce 4 Mount Plugin – Devices and Mount "
+"Points</span></i></b>"
+msgstr "<b><i><span font_size=\"large\">Munta kromprogramo de Xfce 4 – Aparatoj kaj surmetingoj</span></i></b>"
+
+#: panel-plugin/mount-plugin.c:561
+msgid "devices"
+msgstr "aparatoj"
+
+#: panel-plugin/mount-plugin.c:751
+msgid "Mount Plugin"
+msgstr "Munta kromprogramo"
+
+#: panel-plugin/mount-plugin.c:754
+msgid "_Close"
+msgstr "_Fermi"
+
+#: panel-plugin/mount-plugin.c:757
+msgid "Properties"
+msgstr "Ecoj"
+
+#: panel-plugin/mount-plugin.c:788
+msgid ""
+"This is only useful and recommended if you specify \"sync\" as part of the "
+"\"unmount\" command string."
+msgstr "Tio utilas kaj estas rekomendata nur, se vi specifas \"sync\" kiel parton de la komandoĉeno de \"unmount\"."
+
+#: panel-plugin/mount-plugin.c:792
+msgid "Show _message after unmount"
+msgstr "Montri _mesaĝon post demunto"
+
+#: panel-plugin/mount-plugin.c:804
+msgid "You can specify a distinct icon to be displayed in the panel."
+msgstr "Vi povas specifi apartan bildsimbolon montrotan en la panelo."
+
+#: panel-plugin/mount-plugin.c:810
+msgid "Icon:"
+msgstr "Bildsimbolo:"
+
+#: panel-plugin/mount-plugin.c:814
+msgid "Select an image"
+msgstr "Elekti bildon"
+
+#: panel-plugin/mount-plugin.c:821
+msgid "_General"
+msgstr "_Ĝenerala"
+
+#: panel-plugin/mount-plugin.c:836
+#, c-format
+msgid ""
+"This command will be executed after mounting the device with the mount point of the device as argument.\n"
+"If you are unsure what to insert, try \"%s %%m\".\n"
+"'%%d' can be used to specify the device, '%%m' for the mountpoint."
+msgstr "Ĉi tiu komando estos plenumita post muntado de la aparato, kun la surmetingo de la aparato kiel argumento.\nSe vi ne certas, kion enmeti, provu \"%s %%m\".\n'%%d' estas uzebla por specifi la aparaton, '%%m' por la surmetingo."
+
+#: panel-plugin/mount-plugin.c:852
+msgid "_Execute after mounting:"
+msgstr "Pl_enumi post muntado:"
+
+#: panel-plugin/mount-plugin.c:874
+msgid ""
+"WARNING: These options are for experts only! If you do not know what they "
+"may be good for, keep your hands off!"
+msgstr "AVERTO: Ĉi tiuj opcioj estas nur por spertuloj! Se vi ne scias, por kio ili utilas, ne tuŝu ilin!"
+
+#: panel-plugin/mount-plugin.c:878
+msgid "_Custom commands"
+msgstr "_Propraj komandoj"
+
+#: panel-plugin/mount-plugin.c:897
+#, c-format
+msgid ""
+"Most users will only want to prepend \"sudo\" to both commands or prepend \"sync %d &&\" to the \"unmount %d\" command.\n"
+"'%d' is used to specify the device, '%m' for the mountpoint."
+msgstr "Plej multaj uzantoj volos nur antaŭmeti \"sudo\" al ambaŭ komandoj aŭ antaŭmeti \"sync %d &&\" al la komando \"unmount %d\".\n'%d' estas uzata por specifi la aparaton, '%m' por la surmetingo."
+
+#: panel-plugin/mount-plugin.c:905
+msgid "_Mount command:"
+msgstr "_Munta komando:"
+
+#: panel-plugin/mount-plugin.c:910
+msgid "_Unmount command:"
+msgstr "_Demunta komando:"
+
+#: panel-plugin/mount-plugin.c:933
+msgid "_Commands"
+msgstr "_Komandoj"
+
+#: panel-plugin/mount-plugin.c:948
+msgid ""
+"Activate this option to also display network file systems like NFS, SMBFS, "
+"SHFS and SSHFS."
+msgstr "Aktivigu ĉi tiun opcion por montri ankaŭ retajn dosiersistemojn kiel NFS, SMBFS, SHFS kaj SSHFS."
+
+#: panel-plugin/mount-plugin.c:952
+msgid "Display _network file systems"
+msgstr "Montri _retajn dosiersistemojn"
+
+#: panel-plugin/mount-plugin.c:965
+msgid ""
+"Activate this option to also eject a CD-drive after unmounting and to insert"
+" before mounting."
+msgstr "Aktivigu ĉi tiun opcion por ankaŭ elĵeti KD-diskingon post demuntado kaj enmeti antaŭ muntado."
+
+#: panel-plugin/mount-plugin.c:969
+msgid "_Eject CD-drives"
+msgstr "_Elĵeti KD-diskingojn"
+
+#: panel-plugin/mount-plugin.c:982
+msgid "Activate this option to only have the mount points be displayed."
+msgstr "Aktivigu ĉi tiun opcion por montri nur la surmetingojn."
+
+#: panel-plugin/mount-plugin.c:985
+msgid "Display _mount points only"
+msgstr "Montri nur _surmetingojn"
+
+#: panel-plugin/mount-plugin.c:1000
+msgid ""
+"Trim the device names to the number of characters specified in the spin "
+"button."
+msgstr "Mallongigi la nomojn de aparatoj al la nombro da signoj specifita en la nombrokampo."
+
+#: panel-plugin/mount-plugin.c:1006
+msgid "Trim device names: "
+msgstr "Mallongigi nomojn de aparatoj: "
+
+#: panel-plugin/mount-plugin.c:1015
+msgid " characters"
+msgstr " signoj"
+
+#: panel-plugin/mount-plugin.c:1032
+msgid ""
+"Exclude the following file systems from the menu.\n"
+"The list is separated by simple spaces.\n"
+"It is up to you to specify correct devices or mount points.\n"
+"An asterisk (*) can be used as a placeholder at the end of\n"
+"a path, e.g., \"/mnt/*\" to exclude any mountpoints below \"/mnt\".\n"
+msgstr "Ekskludi la sekvajn dosiersistemojn el la menuo.\nLa listo estas apartigita per simplaj spacetoj.\nVi mem devas specifi ĝustajn aparatojn aŭ surmetingojn.\nAsterisko (*) estas uzebla kiel ĵokero ĉe la fino de\nvojo, ekz. \"/mnt/*\" por ekskludi ĉiujn surmetingojn sub \"/mnt\".\n"
+
+#: panel-plugin/mount-plugin.c:1043
+msgid "E_xclude specified file systems"
+msgstr "E_kskludi specifitajn dosiersistemojn"
+
+#: panel-plugin/mount-plugin.c:1058
+msgid "_File systems"
+msgstr "_Dosiersistemoj"
+
+#: panel-plugin/mount-plugin.c:1086
+msgid "Show partitions/devices and allow to mount/unmount them"
+msgstr "Montri subdiskojn/aparatojn kaj ebligi munti/demunti ilin"
+
+#: panel-plugin/mount-plugin.c:1089
+msgid "translator-credits"
+msgstr "Robin van der Vliet <info@robinvandervliet.com>\nIris Ilexiris <iris.ilexiris@gmail.com>"
+
+#: panel-plugin/xfce4-mount-plugin.desktop.in:5
+msgid "Mount devices"
+msgstr "Munti aparatojn"
+
+#: panel-plugin/xfce4-mount-plugin.desktop.in:6
+msgid "Shows all mountable devices and (un)mounts them on request."
+msgstr "Montras ĉiujn munteblajn aparatojn kaj laŭpete (de)muntas ilin."
